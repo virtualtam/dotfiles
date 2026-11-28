@@ -12,6 +12,10 @@ theme = Nord
 #theme = iceberg-light
 #theme = rose-pine-dawn
 
+# Appearance / Opacity
+background-opacity = 1
+background-blur = false
+
 # Appearance / Tabs
 gtk-custom-css = gtk-custom.css
 #gtk-wide-tabs = false
