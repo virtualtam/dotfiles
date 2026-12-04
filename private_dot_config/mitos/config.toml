@@ -1,0 +1,12 @@
+theme = "nord"
+
+[editor.bufferline]
+show = "multiple"
+
+[editor.cursor]
+highlight-line = true
+
+[editor.cursor.shape]
+insert = "bar"
+normal = "block"
+select = "block"
