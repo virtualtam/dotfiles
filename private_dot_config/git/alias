@@ -40,6 +40,8 @@ dmr = diff master
 dsm = diff --stat main
 dsmr = diff --stat master
 dwm = diff --word-diff=color main
+dwr = "diff --word-diff=color --word-diff-regex=[A-Za-z_][A-Za-z_0-9]*|[0-9]+|[][(){}:;,.=<>!+*/%&^|~@#]"
+dwrm = "!git dwr main"
 
 f = fetch
 fav = fetch --all -v
