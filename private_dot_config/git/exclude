@@ -38,6 +38,12 @@ GRTAGS
 GSYMS
 GTAGS
 TAGS
+.TAGS
+!TAGS/
+tags
+.tags
+!tags/
+gtags.files
 
 # Docker
 docker-compose.override.yml
